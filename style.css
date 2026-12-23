@@ -20,3 +20,5 @@ section h2 { display: flex; align-items: center; gap: 16px; margin: 0 0 24px; fo
 .doc::after { content: '→'; font-size: 1.2em }
 .contact { border-top: 1px solid #dae6ec; margin: 0; padding-top: 20px; font-size: .94em }
 @media print { body { font-size: 11pt; background: white } nav { display: none } main { padding: 0 } h1 { font-size: 20pt } h2 { break-after: avoid } p { break-inside: avoid } }
+
+section h2 img { border-radius: 22% }
