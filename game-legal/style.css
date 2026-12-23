@@ -1,0 +1,24 @@
+* { box-sizing: border-box }
+body { margin: 0; color: #17364b; background: #f5f8fa; font: 17px/1.58 system-ui, sans-serif }
+main { max-width: 760px; min-height: 100vh; margin: auto; padding: clamp(24px,6vw,52px) clamp(18px,5vw,46px) 60px; overflow-wrap: anywhere; background: white }
+h1,h2 { color: #102d48; line-height: 1.21; letter-spacing: -.025em; text-wrap: balance }
+h1 { font-size: clamp(20px,6.35vw,36px); margin: 0 0 10px }
+h2 { font-size: 1.25em; margin: 1.4em 0 .55em }
+time { font-size: .88em; color: #526476; display: block; margin-bottom: 1.6em }
+p { margin: .8em 0 }
+a { color: #006975; text-underline-offset: .17em }
+a:focus-visible { outline: 3px solid #d08821; outline-offset: 3px }
+nav { margin-bottom: 30px; padding-bottom: 16px; border-bottom: 1px solid #dae6ec; font-size: .93em }
+nav a,.doc { text-decoration: none; font-weight: 600 }
+nav a:hover,.doc:hover { text-decoration: underline }
+a[href^="mailto:"] { display: inline-block; max-width: 100% }
+.index { background: transparent; padding-top: clamp(45px,12vh,130px) }
+.index h1 { font-size: clamp(28px,6.6vw,38px) }
+section { margin-top: 30px; padding: clamp(18px,4vw,36px); background: white; border: 1px solid #d6e4eb; border-radius: 20px; box-shadow: 0 8px 26px #12344c08 }
+section h2 { display: flex; align-items: center; gap: 16px; margin: 0 0 24px; font-size: 1.55em }
+.doc { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 0; border-top: 1px solid #dae6ec }
+.doc::after { content: '→'; font-size: 1.2em }
+.contact { border-top: 1px solid #dae6ec; margin: 0; padding-top: 20px; font-size: .94em }
+@media print { body { font-size: 11pt; background: white } nav { display: none } main { padding: 0 } h1 { font-size: 20pt } h2 { break-after: avoid } p { break-inside: avoid } }
+
+section h2 img { border-radius: 22% }
